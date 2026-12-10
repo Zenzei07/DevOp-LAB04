@@ -2,7 +2,8 @@
 name: newFeatureRequest
 description: Suggest a new feature
 title: "Feature: "
-assignees: - Zenzei07
+assignees:
+  - Zenzei07
 
 body:
   - type: markdown
