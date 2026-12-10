@@ -29,7 +29,7 @@ body:
         - New Feature
         - New Year New Me?
     validations:
-      required: true
+      required: false
 
   - type: dropdown
     id: operating-system
@@ -43,13 +43,13 @@ body:
         - Linux
         - Other
     validations:
-      required: true
+      required: false
 
   - type: textarea
     id: feature-details
     attributes:
       label: What are the details of your suggestion?
       description: Explain what do you want
-      placeholder: Feature details!
+      value: "Feature details!"
     validations:
       required: false
