@@ -28,6 +28,7 @@ body:
       options:
         - New Feature
         - New Year New Me?
+      default: 0
     validations:
       required: false
 
@@ -42,6 +43,7 @@ body:
         - macOS
         - Linux
         - Other
+      default: 0
     validations:
       required: false
 
